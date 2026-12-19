@@ -1,0 +1,20 @@
+name: FriendCrypto
+version: 1.0.0
+main: ru.friendcrypto.FriendCrypto
+api-version: '1.21'
+author: WhyN0ot
+description: Мини-криптовалюта FriendCoin (FC) с плавающим курсом
+
+commands:
+  fc:
+    description: Курс FriendCoin, покупка и продажа FC
+    usage: /fc [buy <кол-во> | sell <кол-во> | top | stats | admin ...]
+    aliases: [friendcoin]
+
+permissions:
+  friendcrypto.use:
+    description: Использование /fc, /fc buy, /fc sell, /fc top
+    default: true
+  friendcrypto.admin:
+    description: Админ-команды и /fc stats
+    default: op
